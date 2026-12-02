@@ -134,6 +134,12 @@ export const CRAFT_SEO = {
       "An interactive start-to-done state transition with spring motion and status feedback, built entirely with span elements.",
     index: true,
   },
+  "/crafts/30days/day14-reaction-picker": {
+    title: "Day 14 Reaction Picker — Crafts by Yash",
+    description:
+      "A compact reaction picker UI with emoji reactions and counts for comments, messages, and collaborative surfaces.",
+    index: true,
+  },
 } as const satisfies Record<string, TCraftSeo>;
 
 export const craftMetadata = (
