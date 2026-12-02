@@ -16,7 +16,7 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar";
 import { cn } from "@/lib/utils";
-import { motion } from "motion/react";
+import { arc, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 const GROUP_COLOR_CLASSES: Record<string, string> = {
@@ -54,7 +54,7 @@ export const CraftsSidebar = ({ children }: { children: React.ReactNode }) => {
           </SidebarMenu>
         </SidebarHeader>
 
-        <SidebarContent className="items-center justify-center">
+        <SidebarContent className="items-center justify-center px-8">
           {SIDEBAR_DATA?.length > 0
             ? SIDEBAR_DATA.map((data) => {
                 const GroupIcon = data.group.icon;
@@ -87,7 +87,7 @@ export const CraftsSidebar = ({ children }: { children: React.ReactNode }) => {
                                 render={<Link href={route.slug + route.href} />}
                                 tooltip={route.name}
                                 className={cn(
-                                  `hover:bg-transparent active:bg-transparent focus:bg-transparent focus-visible:ring-neutral-800 focus-visible:ring-1 focus-visible:shadow-none text-xs text-neutral-400 rounded-none transition-[color,padding-left] duration-300 ease-out relative`,
+                                  `hover:bg-transparent active:bg-transparent focus:bg-transparent focus-visible:ring-neutral-800 focus-visible:ring-1 focus-visible:shadow-none text-xs text-neutral-400 rounded-none transition-[color,padding-left] duration-300 ease-out`,
                                   isActive && "text-neutral-100 pl-8",
                                 )}
                               >
@@ -144,12 +144,18 @@ const NavigatorActiveBall = ({
   return (
     <motion.span
       layoutId="nav-ball"
-      transition={{ type: "spring", stiffness: 450, damping: 32 }}
+      // transition={{ type: "spring", stiffness: 450, damping: 32 }}
+      transition={{
+        layout: {
+          duration: 0.3,
+          path: arc({ strength: 0.3, peak: 0.76 }),
+        },
+      }}
       style={{
         background: backgroundColor,
       }}
       className={cn(
-        `absolute left-4 top-[calc(50%-0.24rem)] size-2 shrink-0 rounded-full`,
+        `absolute left-4 top-[calc(50%-0.24rem)] size-2 shrink-0 rounded-full z-10`,
         backgroundColor,
       )}
     />
