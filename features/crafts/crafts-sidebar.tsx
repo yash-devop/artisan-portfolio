@@ -38,7 +38,7 @@ export const CraftsSidebar = ({ children }: { children: React.ReactNode }) => {
   return (
     <>
       <Sidebar collapsible="icon" className="absolute inset-y-0 h-full">
-        <SidebarHeader>
+        <SidebarHeader className="px-3">
           <SidebarMenu>
             <SidebarMenuItem>
               <SidebarMenuButton
@@ -54,7 +54,7 @@ export const CraftsSidebar = ({ children }: { children: React.ReactNode }) => {
           </SidebarMenu>
         </SidebarHeader>
 
-        <SidebarContent className="items-center justify-center px-8">
+        <SidebarContent className="items-center justify-center px-1">
           {SIDEBAR_DATA?.length > 0
             ? SIDEBAR_DATA.map((data) => {
                 const GroupIcon = data.group.icon;
@@ -144,20 +144,19 @@ const NavigatorActiveBall = ({
   return (
     <motion.span
       layoutId="nav-ball"
-      // transition={{ type: "spring", stiffness: 450, damping: 32 }}
       transition={{
         layout: {
-          duration: 0.3,
-          path: arc({ strength: 0.3, peak: 0.76 }),
+          duration: 0.4,
+          path: arc({
+            strength: 0.14,
+            peak: 0.99,
+          }),
         },
       }}
       style={{
         background: backgroundColor,
       }}
-      className={cn(
-        `absolute left-4 top-[calc(50%-0.24rem)] size-2 shrink-0 rounded-full z-10`,
-        backgroundColor,
-      )}
+      className="absolute left-4 top-[calc(50%-0.24rem)] size-1 shrink-0 rounded-full z-10"
     />
   );
 };
