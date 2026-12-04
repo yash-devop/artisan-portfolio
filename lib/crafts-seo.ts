@@ -140,6 +140,12 @@ export const CRAFT_SEO = {
       "An active navigation ball that travels along an arc path between sidebar items, with spring motion and a smooth curved trajectory.",
     index: true,
   },
+  "/crafts/30days/day15-animated-color-selector": {
+    title: "Day 15 Animated Color Selector — Crafts by Yash",
+    description:
+      "Color swatches with a selection ring that glides between them.",
+    index: true,
+  },
 } as const satisfies Record<string, TCraftSeo>;
 
 export const craftMetadata = (
