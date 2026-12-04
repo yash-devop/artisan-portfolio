@@ -493,9 +493,9 @@ const SIDEBAR_GROUPS: {
         href: "/day13-start-done",
       },
       {
-        name: "Day14-ReactionPicker",
+        name: "Day14-TravelArcPath",
         slug: "/crafts/30days",
-        href: "/day14-reaction-picker",
+        href: "/day14-travel-arc-path",
       },
     ],
   },

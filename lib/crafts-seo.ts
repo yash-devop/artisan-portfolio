@@ -134,10 +134,10 @@ export const CRAFT_SEO = {
       "An interactive start-to-done state transition with spring motion and status feedback, built entirely with span elements.",
     index: true,
   },
-  "/crafts/30days/day14-reaction-picker": {
-    title: "Day 14 Reaction Picker — Crafts by Yash",
+  "/crafts/30days/day14-travel-arc-path": {
+    title: "Day 14 Travel Arc Path — Crafts by Yash",
     description:
-      "A compact reaction picker UI with emoji reactions and counts for comments, messages, and collaborative surfaces.",
+      "An active navigation ball that travels along an arc path between sidebar items, with spring motion and a smooth curved trajectory.",
     index: true,
   },
 } as const satisfies Record<string, TCraftSeo>;
