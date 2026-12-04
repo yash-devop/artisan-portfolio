@@ -497,6 +497,11 @@ const SIDEBAR_GROUPS: {
         slug: "/crafts/30days",
         href: "/day14-travel-arc-path",
       },
+      {
+        name: "Day15-AnimatedColorSelector",
+        slug: "/crafts/30days",
+        href: "/day15-animated-color-selector",
+      },
     ],
   },
 ];
