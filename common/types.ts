@@ -1,4 +1,13 @@
+import type { ComponentType, SVGProps } from "react";
 import { ICONS } from "./constants";
+
+export type TIntegrationMode = "api" | "mcp";
+
+export type TIntegration = {
+  icon: ComponentType<SVGProps<SVGSVGElement>>;
+  name: string;
+  mode: TIntegrationMode;
+};
 
 export type TExperiences = {
   year: string;

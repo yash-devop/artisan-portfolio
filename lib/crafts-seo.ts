@@ -146,6 +146,12 @@ export const CRAFT_SEO = {
       "Color swatches with a selection ring that glides between them.",
     index: true,
   },
+  "/crafts/30days/day16-add-integration": {
+    title: "Day 16 Add Integration — Crafts by Yash",
+    description:
+      "An integrations manager with a responsive service list, API and MCP modes, animated logo transitions, and per-service connect and disconnect states.",
+    index: true,
+  },
 } as const satisfies Record<string, TCraftSeo>;
 
 export const craftMetadata = (

@@ -13,17 +13,21 @@ import {
 import { ForwardRefExoticComponent, RefAttributes } from "react";
 import { AmazonAwsIcon } from "@/components/icons/aws";
 import { FigmaIcon } from "@/components/icons/figma";
+import { HubspotIcon } from "@/components/icons/hubspot";
+import { LinearIcon } from "@/components/icons/linear";
 import { MongodbWordmarkIcon } from "@/components/icons/mongo";
 import { NextjsIcon } from "@/components/icons/next";
 import { NodejsIcon } from "@/components/icons/node";
 import { RazorpayIcon } from "@/components/icons/razorpay";
 import { ReactIcon } from "@/components/icons/react";
+import { SlackIcon } from "@/components/icons/slack";
+import { StripeIcon } from "@/components/icons/stripe";
 import { ReactQueryIcon } from "@/components/icons/react-query";
 import { ReduxIcon } from "@/components/icons/redux";
 import { TailwindIcon } from "@/components/icons/tailwind";
 import { TurborepoIcon } from "@/components/icons/turbo-repo";
 import { VercelIcon } from "@/components/icons/vercel";
-import { TExperiences, TWork } from "./types";
+import { TExperiences, TIntegration, TWork } from "./types";
 export const NAV_ROUTES = [
   {
     id: 1,
@@ -227,6 +231,34 @@ export const ICONS = {
   github: GithubIcon,
   node: NodejsIcon,
 } as const;
+
+export const INTEGRATIONS_DATA: TIntegration[] = [
+  {
+    icon: StripeIcon,
+    name: "Stripe",
+    mode: "api",
+  },
+  {
+    icon: LinearIcon,
+    name: "Linear",
+    mode: "mcp",
+  },
+  {
+    icon: GithubIcon,
+    name: "GitHub",
+    mode: "api",
+  },
+  {
+    icon: SlackIcon,
+    name: "Slack",
+    mode: "mcp",
+  },
+  {
+    icon: HubspotIcon,
+    name: "HubSpot",
+    mode: "api",
+  },
+];
 
 export const WORK: TWork[] = [
   {
@@ -501,6 +533,11 @@ const SIDEBAR_GROUPS: {
         name: "Day15-AnimatedColorSelector",
         slug: "/crafts/30days",
         href: "/day15-animated-color-selector",
+      },
+      {
+        name: "Day16-AddIntegration",
+        slug: "/crafts/30days",
+        href: "/day16-add-integration",
       },
     ],
   },
