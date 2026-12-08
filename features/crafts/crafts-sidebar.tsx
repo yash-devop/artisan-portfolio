@@ -1,6 +1,7 @@
 "use client";
 
 import { SIDEBAR_DATA } from "@/common/constants";
+import { ArtisanLogo } from "@/components/icons/artisan-logo";
 import {
   Sidebar,
   SidebarContent,
@@ -45,8 +46,8 @@ export const CraftsSidebar = ({ children }: { children: React.ReactNode }) => {
                 size="lg"
                 className="hover:bg-transparent focus:bg-transparent active:bg-transparent font-serif italic"
               >
-                <div
-                  className={`size-6 shrink-0 rounded-sm border ${!open ? "border-neutral-800" : "border-neutral-300"}  bg-linear-to-tr from-white to-indigo-500`}
+                <ArtisanLogo
+                  className={cn("size-6", !open && "border-neutral-800")}
                 />
                 <span className="font-medium">Artisan.</span>
               </SidebarMenuButton>
